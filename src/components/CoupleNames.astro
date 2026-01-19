@@ -1,0 +1,60 @@
+---
+// CoupleNames.astro - Names and tagline with elegant typography
+---
+
+<div class="couple-names">
+  <p class="tagline animate-on-load animate-fade-in-up">We're getting married</p>
+  <h1 class="names animate-on-load animate-fade-in-up delay-200">
+    <span class="name" title="Mohamed Fadl">Mohamed</span>
+    <span class="ampersand">&</span>
+    <span class="name" title="Omnia Mahmoud">Omnia</span>
+  </h1>
+  <div class="divider animate-on-load animate-fade-in-up delay-300"></div>
+</div>
+
+<style>
+  .couple-names {
+    margin-bottom: 2rem;
+  }
+
+  .tagline {
+    font-size: clamp(0.6rem, 2vw, 0.75rem);
+    font-weight: 400;
+    color: var(--color-muted);
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+  }
+
+  .names {
+    font-size: clamp(3.5rem, 14vw, 8rem);
+    font-weight: 400;
+    line-height: 0.85;
+    color: var(--color-ivory);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .name {
+    cursor: default;
+    font-style: italic;
+  }
+
+  .ampersand {
+    font-size: 0.4em;
+    color: var(--color-champagne);
+    font-style: italic;
+    font-weight: 400;
+    margin: 0.1em 0;
+  }
+
+  .divider {
+    width: 4rem;
+    height: 1px;
+    background-color: var(--color-champagne);
+    margin: 1.5rem auto 0;
+    opacity: 0.6;
+  }
+</style>
