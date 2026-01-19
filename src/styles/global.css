@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import "@fontsource-variable/cormorant-garamond";
+@import "@fontsource-variable/cormorant-garamond/wght-italic.css";
+
+/* Custom theme configuration for Tailwind CSS 4 */
+@theme {
+  /* Colors */
+  --color-midnight: #0a0a0f;
+  --color-midnight-light: #14141f;
+  --color-champagne: hsl(43, 50%, 59%);
+  --color-champagne-light: hsl(43, 55%, 70%);
+  --color-champagne-dark: hsl(43, 50%, 45%);
+  --color-muted: hsl(40, 10%, 60%);
+  --color-ivory: hsl(40, 30%, 95%);
+  --color-ivory-muted: hsla(40, 30%, 95%, 0.7);
+
+  /* Font family */
+  --font-serif: "Cormorant Garamond Variable", Georgia, serif;
+
+  /* Custom animations */
+  --animate-fade-in-up: fade-in-up 1s ease-out forwards;
+  --animate-fade-in: fade-in 1.2s ease-out forwards;
+  --animate-shimmer: shimmer 2s ease-in-out infinite;
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes shimmer {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.7;
+    }
+  }
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: var(--color-midnight);
+  color: var(--color-ivory);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Animation delay utilities */
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+.delay-500 { animation-delay: 500ms; }
+.delay-600 { animation-delay: 600ms; }
+.delay-700 { animation-delay: 700ms; }
+.delay-800 { animation-delay: 800ms; }
+
+/* Initially hidden for animation */
+.animate-on-load {
+  opacity: 0;
+}
