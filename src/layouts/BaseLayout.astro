@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { pwaInfo } from 'virtual:pwa-info';
 import Analytics from '@vercel/analytics/astro';
+import InstallPrompt from '../components/InstallPrompt.vue';
 
 interface Props {
   title?: string;
@@ -69,6 +70,7 @@ const ogImageUrl = new URL('/og.png', siteUrl).href;
   </head>
   <body class="min-h-screen overflow-x-hidden">
     <slot />
+    <InstallPrompt client:load />
     <script>
       import { registerSW } from 'virtual:pwa-register';
       registerSW({ immediate: true });
