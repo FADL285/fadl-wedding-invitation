@@ -7,59 +7,7 @@ import Anniversary from '../components/Anniversary.vue';
 <BaseLayout>
   <main>
     <Hero>
-      <svg class="crest" aria-hidden="true" viewBox="0 0 160 80" fill="none" stroke="currentColor" stroke-width="1.4">
-        <g id="sprig">
-          <path d="M71 68Q24 70 15 22Q29 26 30 52Q9 46 6 35Q17 35 30 52Q33 38 28 31Q23 41 30 52M47 63Q27 66 18 54Q30 52 47 63Q35 57 37 43Q45 47 47 63Z"/>
-          <path d="M63 68Q52 76 38 70Q47 65 63 68Z"/>
-        </g>
-        <use href="#sprig" transform="translate(160 0) scale(-1 1)"/>
-        <circle cx="69" cy="40" r="19"/>
-        <circle cx="91" cy="40" r="19"/>
-        <path d="M80 2L83 11L90 14L83 16L80 25L77 16L70 14L77 11Z" fill="currentColor"/>
-      </svg>
-      <p class="label">Our wedding anniversary</p>
-      <h1>Mohamed <i>&amp;</i> Omnia</h1>
-      <p class="date">Married since <time datetime="2026-06-01">June 1, 2026</time></p>
-      <div class="ornament" aria-hidden="true">❦</div>
       <Anniversary client:load />
     </Hero>
   </main>
 </BaseLayout>
-
-<style>
-  .crest { width: clamp(7rem, 16svh, 10rem); color: var(--gold); margin-bottom: 1rem; }
-  h1 {
-    font: 400 clamp(4rem, 9.5vw, 10rem)/1.25 'Pinyon Script', cursive;
-    margin: clamp(1.5rem, 4svh, 3rem) 0 .5rem;
-    text-shadow: 0 4px 24px #170509;
-  }
-  i { font: italic 400 .61em/1 var(--font-serif); color: var(--gold); }
-  .date { font-size: clamp(1.25rem, 2vw, 1.75rem); font-style: italic; }
-  time { font-variant-numeric: lining-nums; }
-  .ornament {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    color: var(--gold);
-    font-size: 1.5rem;
-    margin: 2svh auto;
-  }
-  .ornament::before, .ornament::after {
-    content: '';
-    width: min(23vw, 8rem);
-    height: 1px;
-    background: linear-gradient(90deg, transparent, currentColor);
-  }
-  .ornament::after { transform: rotate(180deg); }
-  @media (max-width: 44rem) {
-    h1 { font-size: min(17vw, 5rem); line-height: 1.05; margin-bottom: 1.5rem; }
-    i { display: block; font-size: .5em; margin: .14em auto; }
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .crest { stroke-dasharray: 240; animation: draw 1.6s ease-out backwards; }
-    .label { animation: rise .8s .2s backwards; }
-    h1 { animation: rise 1s .35s backwards; }
-    .date, .ornament { animation: rise .85s .55s backwards; }
-  }
-  @keyframes draw { from { stroke-dashoffset: 240; opacity: 0; } }
-</style>
