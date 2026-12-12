@@ -10,8 +10,8 @@ interface Props {
 }
 
 const {
-  title = "Mohamed & Omnia - Wedding | June 1, 2026",
-  description = "You're invited to celebrate the wedding of Mohamed & Omnia. Join us on June 1, 2026 at Diamond Villa, El Mahalla El Kubra, Egypt."
+  title = "Mohamed & Omnia - Wedding Anniversary | June 1, 2026",
+  description = "Celebrating Mohamed and Omnia’s marriage since June 1, 2026."
 } = Astro.props;
 
 const siteUrl = Astro.site || new URL('https://wedding.fadl.info');
@@ -37,12 +37,12 @@ const ogImageUrl = new URL('/og.png', siteUrl).href;
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:site_name" content="Mohamed & Omnia Wedding" />
+    <meta property="og:site_name" content="Mohamed & Omnia Anniversary" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:height" content="634" />
     <meta property="og:locale" content="en_US" />
 
     <!-- Twitter -->
@@ -57,7 +57,7 @@ const ogImageUrl = new URL('/og.png', siteUrl).href;
     <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
     <link rel="shortcut icon" href="/favicon/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
-    <meta name="apple-mobile-web-app-title" content="M ♡ O Wedding" />
+    <meta name="apple-mobile-web-app-title" content="M ♡ O Anniversary" />
 
     <!-- PWA Manifest -->
     {pwaInfo?.webManifest?.href && (

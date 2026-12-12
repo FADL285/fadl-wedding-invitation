@@ -1,44 +1,18 @@
-# Wedding Page
+# Mohamed & Omnia’s anniversary
 
-A wedding announcement page for Mohamed & Omnia, built with Astro, Vue, and Tailwind CSS.
+The static Astro site at https://wedding.fadl.info celebrates June 1, 2026. A Vue island counts calendar days in Africa/Cairo and switches to an anniversary greeting every June 1. The original wedding artwork remains the social share image.
 
-## Features
+## Local development
 
-- Responsive design with elegant typography
-- Countdown timer to the wedding date
-- PWA support for offline access
-- Google Calendar integration
-- Google Maps venue link
-- SEO optimized with Open Graph meta tags
+Use Node.js 22.23.4 or newer and npm.
 
-## Tech Stack
-
-- [Astro](https://astro.build) - Static site generator
-- [Vue](https://vuejs.org) - Interactive countdown component
-- [Tailwind CSS](https://tailwindcss.com) - Styling
-- [@vite-pwa/astro](https://vite-pwa-org.netlify.app/frameworks/astro.html) - PWA support
-
-## Project Structure
-
-```text
-/
-├── public/
-│   ├── favicon/        # Favicon assets
-│   ├── images/         # Background images
-│   └── og.png          # Open Graph image
-├── src/
-│   ├── components/     # Astro & Vue components
-│   ├── layouts/        # Base layout with SEO
-│   ├── pages/          # Page routes
-│   └── styles/         # Global styles
-└── astro.config.mjs    # Astro configuration
+```sh
+npm ci
+npm run dev
 ```
 
-## Commands
+Open the local URL printed by Astro. Run `node --test` for the date boundaries. Run `npm run build` and `npm run preview` to check the production service worker. Vercel supplies the analytics endpoint only on deployment.
 
-| Command           | Action                                      |
-| :---------------- | :------------------------------------------ |
-| `npm install`     | Install dependencies                        |
-| `npm run dev`     | Start local dev server at `localhost:4321`  |
-| `npm run build`   | Build production site to `./dist/`          |
-| `npm run preview` | Preview build locally before deploying      |
+## Dependency maintenance
+
+SVGO 4.1.0 and its css-select dependency request css-what 7. The scoped npm override selects 8.1.0 for security fixes. Remove the override once both upstream ranges accept a patched version and a clean install passes npm audit.

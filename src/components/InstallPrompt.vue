@@ -120,7 +120,7 @@ onUnmounted(() => {
         <div class="install-text">
           <p class="install-title">Add to Home Screen</p>
           <p class="install-description">
-            Install this app for quick access to wedding details
+            Install this app for quick access to our anniversary
           </p>
         </div>
 

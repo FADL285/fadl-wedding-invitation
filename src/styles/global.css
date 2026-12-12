@@ -1,3 +1,4 @@
+@import "@fontsource/pinyon-script/latin-400.css";
 @import "tailwindcss";
 @import "@fontsource-variable/cormorant-garamond";
 @import "@fontsource-variable/cormorant-garamond/wght-italic.css";
@@ -17,65 +18,23 @@
   /* Font family */
   --font-serif: "Cormorant Garamond Variable", Georgia, serif;
 
-  /* Custom animations */
-  --animate-fade-in-up: fade-in-up 1s ease-out forwards;
-  --animate-fade-in: fade-in 1.2s ease-out forwards;
-  --animate-shimmer: shimmer 2s ease-in-out infinite;
-
-  @keyframes fade-in-up {
-    from {
-      opacity: 0;
-      transform: translateY(30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  @keyframes fade-in {
-    from {
-      opacity: 0;
-    }
-    to {
-      opacity: 1;
-    }
-  }
-
-  @keyframes shimmer {
-    0%, 100% {
-      opacity: 1;
-    }
-    50% {
-      opacity: 0.7;
-    }
-  }
-}
-
-/* Base styles */
-html {
-  scroll-behavior: smooth;
 }
 
 body {
+  --gold: #ecc787;
   font-family: var(--font-serif);
-  background-color: var(--color-midnight);
-  color: var(--color-ivory);
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  color: #fff4e4;
+  background: #12090d;
 }
 
-/* Animation delay utilities */
-.delay-100 { animation-delay: 100ms; }
-.delay-200 { animation-delay: 200ms; }
-.delay-300 { animation-delay: 300ms; }
-.delay-400 { animation-delay: 400ms; }
-.delay-500 { animation-delay: 500ms; }
-.delay-600 { animation-delay: 600ms; }
-.delay-700 { animation-delay: 700ms; }
-.delay-800 { animation-delay: 800ms; }
+.label {
+  font-weight: 600;
+  font-size: clamp(.78rem, 1.3vw, 1rem);
+  text-transform: uppercase;
+  letter-spacing: .23em;
+  color: var(--gold);
+}
 
-/* Initially hidden for animation */
-.animate-on-load {
-  opacity: 0;
+@keyframes rise {
+  from { opacity: 0; transform: translateY(.85rem); }
 }
