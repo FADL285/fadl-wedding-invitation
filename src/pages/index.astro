@@ -1,29 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
-import CoupleNames from '../components/CoupleNames.astro';
-import EventDetails from '../components/EventDetails.astro';
-import VenueDetails from '../components/VenueDetails.astro';
-import ActionButtons from '../components/ActionButtons.astro';
-import CountdownTimer from '../components/CountdownTimer.vue';
+import Anniversary from '../components/Anniversary.vue';
 ---
 
 <BaseLayout>
-  <main class="main-wrapper">
+  <main>
     <Hero>
-      <CoupleNames />
-      <EventDetails />
-      <div class="animate-on-load animate-fade-in-up delay-400">
-        <CountdownTimer client:visible />
-      </div>
-      <VenueDetails />
-      <ActionButtons />
+      <Anniversary client:load />
     </Hero>
   </main>
 </BaseLayout>
-
-<style>
-  .main-wrapper {
-    position: relative;
-  }
-</style>
